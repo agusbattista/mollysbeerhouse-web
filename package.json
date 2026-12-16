@@ -20,9 +20,6 @@
   },
   "homepage": "https://github.com/agusbattista/mollysbeerhouse-web#readme",
   "devDependencies": {
-    "@babel/core": "^7.27.1",
-    "@babel/preset-env": "^7.27.2",
-    "babel-jest": "^30.5.2",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2"
   },
