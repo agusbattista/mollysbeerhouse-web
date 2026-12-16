@@ -453,6 +453,11 @@ footer li {
 
 /* Pantallas pequeñas (móviles) */
 @media (max-width: 768px) {
+  /* Evita que el header fijo tape el título al navegar a una sección */
+  html {
+    scroll-padding-top: 7vh;
+  }
+
   /* Header */
   .header-cerrado {
     position: fixed;
