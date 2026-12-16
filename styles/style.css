@@ -222,6 +222,10 @@ footer p {
   padding-bottom: var(--padding-lg);
 }
 
+#cervezas-favoritas {
+  padding-top: var(--padding-md);
+}
+
 .container {
   display: inline-flex;
   flex-wrap: wrap;
