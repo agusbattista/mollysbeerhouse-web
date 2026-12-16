@@ -9,6 +9,7 @@ import Container from "./Container.js";
 import Formulario from "./Formulario.js";
 import DataService from "./DataService.js";
 import Cerveza from "./Cerveza.js";
+import Copyright from "./Copyright.js";
 
 const dataService = new DataService(CONFIG.URL_CERVEZAS);
 const alerta = new Alerta(
@@ -25,10 +26,12 @@ favManager.setCardManager(cardManager);
     Sólo se necesita instanciar el objeto. */
 const formulario = new Formulario(alerta);
 const cerveza = new Cerveza(alerta);
+const copyright = new Copyright();
 
 document.addEventListener("DOMContentLoaded", async () => {
   try {
     menuHamburguesa.inicializar();
+    copyright.actualizarAnio();
     await Promise.all([
       favManager.cargarFavoritos(),
       cerveza.cargarCervezas(dataService, container, cardManager),
